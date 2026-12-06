@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "codevalid": {
+      "type": "http",
+      "url": "${CODEVALID_MCP_URL:-https://app.codevalid.io/mcp}"
+    }
+  }
+}

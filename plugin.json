@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codevalid",
+  "version": "1.0.0",
+  "description": "CodeValid for coding agents: read features and their test results, keep features up to date as you build, and check changes on the pull request.",
+  "author": {
+    "name": "CodeValid",
+    "url": "https://codevalid.io"
+  },
+  "homepage": "https://codevalid.io",
+  "repository": "https://github.com/ProjectEminence/CodeValid-Plugin"
+}
