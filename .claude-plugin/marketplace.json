@@ -1,0 +1,15 @@
+{
+  "name": "codevalid",
+  "owner": {
+    "name": "CodeValid",
+    "url": "https://codevalid.io"
+  },
+  "description": "CodeValid plugins",
+  "plugins": [
+    {
+      "name": "codevalid",
+      "source": "./",
+      "description": "CodeValid for coding agents: read features and their test results, keep features up to date as you build, and check changes on the pull request."
+    }
+  ]
+}

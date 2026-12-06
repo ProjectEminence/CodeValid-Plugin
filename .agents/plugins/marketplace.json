@@ -1,0 +1,20 @@
+{
+  "name": "codevalid",
+  "interface": {
+    "displayName": "CodeValid"
+  },
+  "plugins": [
+    {
+      "name": "codevalid",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ProjectEminence/CodeValid-Plugin.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

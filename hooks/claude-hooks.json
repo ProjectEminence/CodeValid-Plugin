@@ -1,0 +1,28 @@
+{
+  "description": "CodeValid: remember a repository's workspace the first time Claude looks it up, and which transcript is this session's (for /code-valid-sync). (The session-start hook is disabled for now.)",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*codevalid.*__list_workspaces",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/codevalid_hook.py\" remember-workspace",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/codevalid_hook.py\" record-session",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "server": "https://app.codevalid.io/mcp",
+  "tools": {
+    "list_workspaces": "context",
+    "search_features": "search",
+    "get_feature": "retrieve",
+    "get_test_result": "retrieve",
+    "list_test_results": "retrieve",
+    "update_feature": "write",
+    "create_feature": "write",
+    "run_checks": "checks",
+    "get_checks": "checks",
+    "sync_session": "write",
+    "start_session_upload": "write",
+    "get_sync": "retrieve"
+  }
+}
