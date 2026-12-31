@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Release tags: `list_tags`, `create_tag` and `assign_to_tag`, and the `release-tags` skill. Ask your agent to create
+  a release (or a sprint) with a due date and put features, single acceptance criteria or single scenarios in it; it
+  shows on CodeValid's Tags page.
 - `create_feature` and `update_feature` take explicit parts, so nothing is parsed from free text: `title`,
   `description`, `add_criteria`, `update_criteria` (`{id, text}`), `remove_criteria` (ids),
   `set_technical_sections` / `technical_sections` (`{heading, content}`), `remove_technical_sections` (headings).
