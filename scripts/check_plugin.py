@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 _CANDIDATE = re.compile(r"`([a-z]+(?:_[a-z]+)+)`")
-_TOOL_VERBS = ("list_", "search_", "get_", "update_", "create_", "run_", "sync_", "start_")
+_TOOL_VERBS = ("list_", "search_", "get_", "update_", "create_", "run_", "sync_", "start_", "assign_")
 # Result fields and arguments the skills mention in backticks that look like tool names.
 _FIELDS = {"run_id", "sync_id", "update_criteria"}  # update_criteria: an update_feature argument
 

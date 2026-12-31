@@ -13,6 +13,9 @@
     "get_checks": "checks",
     "sync_session": "write",
     "start_session_upload": "write",
-    "get_sync": "retrieve"
+    "get_sync": "retrieve",
+    "list_tags": "retrieve",
+    "create_tag": "write",
+    "assign_to_tag": "write"
   }
 }

@@ -9,6 +9,7 @@ With the plugin installed, your coding agent can:
 - **keep features current** as it builds: update a feature's name, description, acceptance criteria and
   technical details, or create a feature. Every change shows in the feature's history as made by your agent
   on your behalf;
+- **plan a release**: create a tag with a due date, assign the features it should ship, and ask how it is going;
 - **check the change**: open the pull request so CodeValid runs the feature's scenarios against it, and get
   the results back.
 
@@ -60,6 +61,7 @@ Open your repository in the agent and ask, for example:
 - "Which CodeValid features cover checkout, and are they passing?"
 - "Why is the 'add to cart beyond stock' check failing? Give me the result I can paste into the ticket."
 - "Add an endpoint to remove an item from the cart, and update the CodeValid feature."
+- "Create a release 1.2 in CodeValid, due January 20, with checkout and refunds in it."
 - "Let's design product reviews together, then build it spec-first and get the CodeValid checks green."
 
 The agent picks the CodeValid workspace from your repository's GitHub remote and asks only when more than one
@@ -80,12 +82,16 @@ workspace fits.
 | `get_checks` | Wait for CodeValid's checks on the pull request; each result says whether to fix the code |
 | `sync_session` | Send the session's decisions, feature by feature (used by `/code-valid-sync`) |
 | `get_sync` | A sync's outcome: features updated or created, changes held for your review |
+| `list_tags` | Your releases and sprints: dates, what each holds and its progress |
+| `create_tag` | Create a release or sprint and assign to it in one call (only when you ask) |
+| `assign_to_tag` | Add features, criteria, scenarios or other tags to an existing one |
 
 | Skill | What it teaches the agent |
 | --- | --- |
 | [`select-workspace`](skills/select-workspace/SKILL.md) | Match your repository to a CodeValid workspace |
 | [`read-feature`](skills/read-feature/SKILL.md) | Read a feature, its scenarios and results, and report them as recorded |
 | [`update-feature`](skills/update-feature/SKILL.md) | Only when you ask for it: create a feature, or make an exact change to one, directly |
+| [`release-tags`](skills/release-tags/SKILL.md) | Create a release or sprint, put features in it, and say how it is going |
 
 | Command | What it does |
 | --- | --- |
