@@ -1,6 +1,6 @@
 ---
 name: release-tags
-description: Create a release (or a sprint) in CodeValid as a tag, assign features to it, and say how it is going. Use when the user asks to plan, create or tag a release or sprint, to put a feature in one, or whether a release is ready.
+description: Create a release (or a sprint) in CodeValid as a tag, set or move its dates, assign features to it, and say how it is going. Use when the user asks to plan, create or tag a release or sprint, to change its date, to put a feature in one, or whether a release is ready.
 ---
 
 # Releases and sprints: CodeValid tags
@@ -33,8 +33,11 @@ Call `search_features` for each feature the user named, and use the ids it retur
 
 - `create_tag` takes the `name` and everything to assign in one call. Set `due_on` only to a date the user gave,
   with their `timezone` (e.g. `America/Chicago`).
-- `assign_to_tag` only adds. To remove an item, move it to another tag or change a date, the user opens the tag
-  in CodeValid.
+- `update_tag` sets or changes the dates of a tag that exists: `due_on`, `starts_on`, `check_time`, `timezone`. Send
+  only what changes, and only dates the user gave. If its final run was done, a new due date or time clears that
+  result and it runs again: say so.
+- `assign_to_tag` only adds. To remove an item, move it to another tag, rename a tag or clear a date, the user opens
+  the tag in CodeValid.
 - An unknown feature, criterion or scenario is refused with its id, and nothing is saved. Correct it and send the
   whole call again.
 

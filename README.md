@@ -84,6 +84,7 @@ workspace fits.
 | `get_sync` | A sync's outcome: features updated or created, changes held for your review |
 | `list_tags` | Your releases and sprints: dates, what each holds and its progress |
 | `create_tag` | Create a release or sprint and assign to it in one call (only when you ask) |
+| `update_tag` | Set or change a release's dates |
 | `assign_to_tag` | Add features, criteria, scenarios or other tags to an existing one |
 
 | Skill | What it teaches the agent |

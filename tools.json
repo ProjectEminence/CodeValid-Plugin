@@ -16,6 +16,7 @@
     "get_sync": "retrieve",
     "list_tags": "retrieve",
     "create_tag": "write",
+    "update_tag": "write",
     "assign_to_tag": "write"
   }
 }
